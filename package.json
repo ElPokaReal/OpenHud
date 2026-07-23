@@ -26,7 +26,7 @@
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.47.11",
-    "axios": "^1.7.9",
+    "axios": "^1.18.0",
     "cors": "^2.8.5",
     "csgogsi": "^3.0.7",
     "express": "^4.21.2",
